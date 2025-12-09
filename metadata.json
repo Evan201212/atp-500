@@ -1,0 +1,5 @@
+{
+  "name": "FPV AI Builder",
+  "description": "Assistant intelligent pour la configuration de drones FPV personnalisé utilisant Gemini et Google Search.",
+  "requestFramePermissions": []
+}
